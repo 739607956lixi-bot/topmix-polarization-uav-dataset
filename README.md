@@ -1,2 +1,18 @@
-# topmix-polarization-uav-dataset
-A polarization image dataset for UAV detection in complex low-altitude scenes.
+# Polarization UAV Dataset
+
+本数据集用于复杂低空场景下的偏振无人机检测，对应论文《基于偏振响应增强与图像加权混合训练的无人机检测方法》。
+
+## 数据集概况
+
+数据集包含 5,309 幅图像，来自 22 个采集场景，覆盖天空、树木、建筑物、玻璃幕墙等背景。数据按采集场景划分，同一场景的图像仅分配至一个子集。
+
+| 子集 | 图像数量 |
+| --- | ---: |
+| 训练集 | 3,637 |
+| 验证集 | 851 |
+| 测试集 | 821 |
+
+## 数据下载
+
+- [夸克网盘下载](https://pan.quark.cn/s/6411342612c3?pwd=ZQwx)
+- 提取码：`ZQwx`
